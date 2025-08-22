@@ -12,4 +12,6 @@ internal class AnimalsDbContext: DbContext
     public DbSet<Dog> Dogs { get; set; }
     public DbSet<Cat> Cats { get; set; }
     public DbSet<Parrot> Parrots { get; set; }
+    public DbSet<Horse> Horsess { get; set; }
+    public DbSet<Hamster> Hamsters { get; set; }
 }
